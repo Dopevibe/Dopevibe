@@ -1,27 +1,15 @@
 # Hi, I'm Rashid Ali
 
-Full-Stack Developer with a degree in **Information Technology from BUITEMS**. I build clean, practical, and responsive web applications using modern frontend and backend technologies.
+Software developer from Quetta, Pakistan. I build desktop tools and web applications with C++, Qt, JavaScript, and Node.js.
 
----
+### Featured Project
+- **[DOPE Download Manager](https://github.com/Dopevibe/dope)** - Free, open-source C++20/Qt 6 download manager for Windows (64-bit) and Linux with multi-connection acceleration, browser video capture, and built-in BitTorrent.
+  - Website: [dope-download-manager.vercel.app](https://dope-download-manager.vercel.app)
 
-### Live Portfolio & Work
-- **Explore Live Portfolio**: [rashid-ali-portfolio-one.vercel.app](https://rashid-ali-portfolio-one.vercel.app) (or [rashidali.is-a.dev](https://rashidali.is-a.dev))
-- **LinkedIn**: [linkedin.com/in/rashidalix](https://linkedin.com/in/rashidalix)
+### Stack
+- **Desktop & Systems:** C++20, Qt 6, libcurl, SQLite, libtorrent
+- **Web:** JavaScript, TypeScript, React, Node.js, Express, PHP
+- **Databases & Tools:** PostgreSQL, MySQL, MongoDB, Git, CMake
 
----
-
-### Technical Capabilities
-- **Frontend**: HTML5, CSS3, JavaScript (ES6+), React, Bootstrap, Responsive UI/UX
-- **Backend & APIs**: Node.js, Express.js, PHP, RESTful APIs
-- **Databases**: MySQL, MongoDB, PostgreSQL
-- **Tools & Workflow**: Git, GitHub, VS Code, Vercel
-
----
-
-### Education & Training
-- **Bachelor of Information Technology** - BUITEMS
-- **Full-Stack Web Development** - Saylani Mass IT Training (SMIT)
-
----
-
-*"Building clean, reliable web systems with modern code and practical architecture."*
+### Connect
+- **LinkedIn:** [linkedin.com/in/rashidalix](https://www.linkedin.com/in/rashidalix)
