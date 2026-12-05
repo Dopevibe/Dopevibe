@@ -1,15 +1,12 @@
-# Hi, I'm Rashid Ali
+# Rashid Ali (@Dopevibe)
 
-Software developer from Quetta, Pakistan. I build desktop tools and web applications with C++, Qt, JavaScript, and Node.js.
+I got tired of paying for download managers that still nagged me with popups, so I built my own in C++20 and Qt 6.
 
-### Featured Project
-- **[DOPE Download Manager](https://github.com/Dopevibe/dope)** - Free, open-source C++20/Qt 6 download manager for Windows (64-bit) and Linux with multi-connection acceleration, browser video capture, and built-in BitTorrent.
-  - Website: [dope-download-manager.vercel.app](https://dope-download-manager.vercel.app)
+### Currently Building
+- **[DOPE Download Manager](https://github.com/Dopevibe/dope)** ([website](https://dope-download-manager.vercel.app))
+  Free, open-source desktop downloader for Windows (64-bit) and Linux. Up to 32 parallel connections, browser video capture, and built-in BitTorrent. No trials, no ads, no paywalls.
 
-### Stack
-- **Desktop & Systems:** C++20, Qt 6, libcurl, SQLite, libtorrent
-- **Web:** JavaScript, TypeScript, React, Node.js, Express, PHP
-- **Databases & Tools:** PostgreSQL, MySQL, MongoDB, Git, CMake
+### What I Write
+`C++20` · `Qt 6` · `JavaScript` · `TypeScript` · `Node.js` · `SQLite`
 
-### Connect
-- **LinkedIn:** [linkedin.com/in/rashidalix](https://www.linkedin.com/in/rashidalix)
+If DOPE saves you time, drop a star or break something and open an issue.
